@@ -1,7 +1,39 @@
 {
  "version": 1,
- "generated_at": "2026-11-28T12:55:05Z",
+ "generated_at": "2026-11-29T13:16:09Z",
  "days": [
+  {
+   "date": "2026-11-29",
+   "items": [
+    {
+     "category": "security",
+     "title": "Důležité státní online služby nefungují, řeší se pokus o kybernetický útok",
+     "summary": "Digitální a informační agentura (DIA) řeší kybernetický incident, kvůli kterému omezuje provoz důležitých státních služeb Portál občana a Portál veřejné správy. Mělo dojít k pokusu o hackerský útok.",
+     "source": "Lupa.cz",
+     "url": "https://www.lupa.cz/aktuality/dulezite-statni-online-sluzby-nefunguji-resi-se-pokus-o-kyberneticky-utok/?utm_source=rss&utm_medium=text&utm_campaign=rss",
+     "published_at": "2026-11-29T09:39:25Z",
+     "coverage": []
+    },
+    {
+     "category": "tech",
+     "title": "Huawei se s mobily na globální trh jen tak nevrátí. A nepomůže mu ani založení nové dceřiné značky",
+     "summary": "Americký soud uznal Huawei vinným z krádeží technologií a obcházení sankcí • Firma vinu odmítá a proti rozsudku se odvolá, přesto jí při hrozí miliardové pokuty • Rozsudek komplikuje snahu značky o návrat na globální trh s telefony",
+     "source": "Živě.cz",
+     "url": "https://mobilmania.zive.cz/clanky/huawei-se-s-mobily-na-globalni-trh-jen-tak-nevrati-nepomuze-mu-ani-zalozeni-nove-dcerine-znacky/sc-3-a-1365773/default.aspx",
+     "published_at": "2026-11-28T09:45:00Z",
+     "coverage": []
+    },
+    {
+     "category": "ai",
+     "title": "FFmpeg s AI Super Resolution pro Intel oneAPI, Plasma 6.9 s dalšími vylepšeními",
+     "summary": "Týden v KDE přináší opravený KRunner či vylepšený Dolphin, týden v GNOME zejména o rozšířeních desktopu, vývojová verze Wine 11.23 pro 64bit ARM macOS, nový ovladač pro Microsoft ReFS vzniklý s pomocí reverzního inženýrství s AI Claude.",
+     "source": "Root.cz",
+     "url": "https://www.root.cz/clanky/ffmpeg-s-ai-super-resolution-pro-intel-oneapi-plasma-6-9-s-dalsimi-vylepsenimi/?utm_source=rss&utm_medium=text&utm_campaign=rss",
+     "published_at": "2026-11-28T23:00:00Z",
+     "coverage": []
+    }
+   ]
+  },
   {
    "date": "2026-11-28",
    "items": [
@@ -44,38 +76,6 @@
      "source": "Root.cz",
      "url": "https://www.root.cz/clanky/do-jadra-linux-miri-klicovy-ovladac-amdxdna-1-0-i-lepsi-podpora-vice-intel-gpu-s-velkou-vram/?utm_source=rss&utm_medium=text&utm_campaign=rss",
      "published_at": "2026-11-26T23:00:00Z",
-     "coverage": []
-    }
-   ]
-  },
-  {
-   "date": "2026-11-26",
-   "items": [
-    {
-     "category": "tech",
-     "title": "Evropská unie chystá protiofenzívu v umělé inteligenci a kvantech, má pomoct v přepočtu přes bilion korun",
-     "summary": "Evropská komise chce zásadně finančně podpořit rozvoj umělé inteligence a kvantových technologií. Komise představila „Quantum Act“ a také nový investiční nástroj Sovereign Tech Equity Fund (STEF), přes který mají proudit investice do umělé inteligence a kvanatové výpočetní techniky. Podle listu Financial Times má jeho objem dosáhnout 50 miliard eur, tedy v přepočtu přes 1,2 bilionu Kč.",
-     "source": "Lupa.cz",
-     "url": "https://www.lupa.cz/aktuality/evropska-unie-chysta-protiofenzivu-v-umele-inteligenci-a-kvantech-ma-pomoct-v-prepoctu-pres-bilion-korun/?utm_source=rss&utm_medium=text&utm_campaign=rss",
-     "published_at": "2026-11-25T13:46:39Z",
-     "coverage": []
-    },
-    {
-     "category": "security",
-     "title": "Chrání vaše hesla, ale sami mají máslo na hlavě. Hacker napadl 1Password",
-     "summary": "1Password hackli přes kompromitovaný zaměstnanecký účet. • Útočník získal zákaznické údaje, zdrojový kód i interní informace. • Hesla ani obsah trezorů podle firmy ohroženy nebyly.",
-     "source": "Živě.cz",
-     "url": "https://www.zive.cz/clanky/chrani-vase-hesla-ale-sami-maji-maslo-na-hlave-hacker-napadl-1password/sc-3-a-244666/default.aspx",
-     "published_at": "2026-11-26T07:45:00Z",
-     "coverage": []
-    },
-    {
-     "category": "security",
-     "title": "Kybernetické útoky mohly zasáhnout desítky lodí po celém světě. Podezření míří na Írán, důkazy ale chybí",
-     "summary": "Americké úřady vyšetřují kybernetické útoky až na 50 obchodních lodí a tankerů • Útočníci zneužívali zranitelnost FortiBleed v routerech Fortinet a přidali i výhrůžky • Hlavním podezřelým zůstává Írán, ale přímé důkazy chybí. V hledáčku je i Rusko",
-     "source": "Živě.cz",
-     "url": "https://vtm.zive.cz/clanky/kyberneticke-utoky-mohly-zasahnout-desitky-lodi-po-celem-svete-podezreni-miri-na-iran-dukazy-ale-chybi/sc-870-a-244655/default.aspx",
-     "published_at": "2026-11-26T06:45:00Z",
      "coverage": []
     }
    ]
