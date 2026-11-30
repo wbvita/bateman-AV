@@ -1,7 +1,39 @@
 {
  "version": 1,
- "generated_at": "2026-11-29T13:16:09Z",
+ "generated_at": "2026-11-30T15:16:28Z",
  "days": [
+  {
+   "date": "2026-11-30",
+   "items": [
+    {
+     "category": "security",
+     "title": "Portál občana či eDoklady nefungují, DIA řeší kybernetický útok [AKTUALIZACE]",
+     "summary": "AKTUALIZACE 30. 11. 8:10 – Portál občana, eDoklady a Portál veřejné správy jsou v pondělí ráno stále nedostupné.",
+     "source": "Lupa.cz",
+     "url": "https://www.lupa.cz/aktuality/dulezite-statni-online-sluzby-nefunguji-resi-se-pokus-o-kyberneticky-utok/?utm_source=rss&utm_medium=text&utm_campaign=rss",
+     "published_at": "2026-11-29T09:39:25Z",
+     "coverage": []
+    },
+    {
+     "category": "security",
+     "title": "Na Portál občana zaútočili hackeři, indicie ukazuje na Čínu. K úniku uživatelských dat nedošlo",
+     "summary": "Na Portálu občana se v neděli objevil hackerský nápis Gothic Panda. • DIA preventivně vypnula i Portál veřejné správy a aplikaci eDoklady. • Data podle prvotních informací neunikla, kdy služby obnoví, DIA zatím neoznámila.",
+     "source": "Živě.cz",
+     "url": "https://www.zive.cz/clanky/na-portal-obcana-zautocili-hackeri-indicie-ukazuje-na-cinu-dia-vypnula-i-edoklady/sc-3-a-244723/default.aspx",
+     "published_at": "2026-11-30T07:45:00Z",
+     "coverage": []
+    },
+    {
+     "category": "ai",
+     "title": "EU má kvantový zákon, šifrování možná v ohrožení kvůli AI, nová simulace molekul z Evropy",
+     "summary": "Pravidelný přehled novinek z rozsáhlého a rozvíjejícího se oboru kvantových počítačů, který vydáváme ve spolupráci s blogem Qubits.cz.",
+     "source": "Lupa.cz",
+     "url": "https://www.lupa.cz/clanky/eu-ma-kvantovy-zakon-sifrovani-mozna-v-ohrozeni-kvuli-ai-nova-simulace-molekul-z-evropy/?utm_source=rss&utm_medium=text&utm_campaign=rss",
+     "published_at": "2026-11-29T18:00:00Z",
+     "coverage": []
+    }
+   ]
+  },
   {
    "date": "2026-11-29",
    "items": [
@@ -53,29 +85,6 @@
      "source": "Živě.cz",
      "url": "https://mobilmania.zive.cz/clanky/huawei-se-s-mobily-na-globalni-trh-jen-tak-nevrati-nepomuze-mu-ani-zalozeni-nove-dcerine-znacky/sc-3-a-1365773/default.aspx",
      "published_at": "2026-11-28T09:45:00Z",
-     "coverage": []
-    }
-   ]
-  },
-  {
-   "date": "2026-11-27",
-   "items": [
-    {
-     "category": "science",
-     "title": "Musk dá všem dětem v USA akcie SpaceX, Huawei kradla a podváděla, čekání na evropský procesor z Brna",
-     "summary": "Evropské AI gigafactory brzdí papírování. Obří prodeje GTA 6. Akcie Anthropicu spadly pod hodnotu při úpisu.",
-     "source": "Lupa.cz",
-     "url": "https://www.lupa.cz/clanky/musk-da-vsem-detem-v-usa-akcie-spacex-huawei-kradla-a-podvadela-cekani-na-evropsky-procesor-z-brna/?utm_source=rss&utm_medium=text&utm_campaign=rss",
-     "published_at": "2026-11-27T05:30:00Z",
-     "coverage": []
-    },
-    {
-     "category": "tech",
-     "title": "Do jádra míří klíčový ovladač AMDXDNA 1.0 i lepší podpora více Intel GPU s velkou VRAM",
-     "summary": "Nový NTFS ovladač dostává podporu O_TMPFILE, volitelná blokace /proc/kcore pro vyšší bezpečnost, podpora Ryzen AI NPU10 a NPU11, identifikátory budoucích procesorů Intel Coral Rapids a Razor Lake, whitelist pro Xeony s možností Peer-To-Peer DMA.",
-     "source": "Root.cz",
-     "url": "https://www.root.cz/clanky/do-jadra-linux-miri-klicovy-ovladac-amdxdna-1-0-i-lepsi-podpora-vice-intel-gpu-s-velkou-vram/?utm_source=rss&utm_medium=text&utm_campaign=rss",
-     "published_at": "2026-11-26T23:00:00Z",
      "coverage": []
     }
    ]
