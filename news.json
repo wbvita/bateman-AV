@@ -1,7 +1,39 @@
 {
  "version": 1,
- "generated_at": "2026-11-30T15:16:28Z",
+ "generated_at": "2026-12-01T22:31:32Z",
  "days": [
+  {
+   "date": "2026-12-01",
+   "items": [
+    {
+     "category": "tech",
+     "title": "Naděje pro pacienty s Alzheimerem. Česko na to kupuje počítač se 128 grafickými kartami Nvidia",
+     "summary": "Česká republika bude mít další superpočítač, respektive cluster pro umělou inteligenci. Jmenovat se bude CLARA a provozovat ho bude národní superpočítačové centrum IT4Innovations při VŠB-TUO v Ostravě.",
+     "source": "Lupa.cz",
+     "url": "https://www.lupa.cz/aktuality/nadeje-pro-pacienty-s-alzheimerem-cesko-na-to-kupuje-pocitac-se-128-grafickymi-kartami-nvidia/?utm_source=rss&utm_medium=text&utm_campaign=rss",
+     "published_at": "2026-12-01T09:00:49Z",
+     "coverage": []
+    },
+    {
+     "category": "security",
+     "title": "Na Portál občana zaútočili hackeři. Po dvou dnech se všechny služby vrací k normálu",
+     "summary": "Na Portálu občana se v neděli objevil hackerský nápis Gothic Panda. • DIA preventivně vypnula i Portál veřejné správy a aplikaci eDoklady. • Data podle prvotních informací neunikla, kdy služby obnoví, DIA zatím neoznámila.",
+     "source": "Živě.cz",
+     "url": "https://www.zive.cz/clanky/na-portal-obcana-zautocili-hackeri-indicie-ukazuje-na-cinu-dia-vypnula-i-edoklady/sc-3-a-244723/default.aspx",
+     "published_at": "2026-12-01T08:32:00Z",
+     "coverage": []
+    },
+    {
+     "category": "security",
+     "title": "Apple půl roku přehlížel špionážní malware pro iPhony. Ostatní přitom poučuje o bezpečnosti",
+     "summary": "V App Storu se půl roku skrýval špionážní malware aktivovaný speciálním kódem • Kontroly Applu nestíhají nápor novinek a neodhalí dosud neaktivní škodlivý kód • Pozor si dejte hlavně na cizí aktivační kódy a zbytečná oprávnění",
+     "source": "Živě.cz",
+     "url": "https://mobilmania.zive.cz/clanky/apple-pul-roku-prehlizel-spionazni-malware-pro-iphony-ostatni-pritom-poucuje-o-bezpecnosti/sc-3-a-1365807/default.aspx",
+     "published_at": "2026-12-01T16:45:00Z",
+     "coverage": []
+    }
+   ]
+  },
   {
    "date": "2026-11-30",
    "items": [
@@ -62,29 +94,6 @@
      "source": "Root.cz",
      "url": "https://www.root.cz/clanky/ffmpeg-s-ai-super-resolution-pro-intel-oneapi-plasma-6-9-s-dalsimi-vylepsenimi/?utm_source=rss&utm_medium=text&utm_campaign=rss",
      "published_at": "2026-11-28T23:00:00Z",
-     "coverage": []
-    }
-   ]
-  },
-  {
-   "date": "2026-11-28",
-   "items": [
-    {
-     "category": "ai",
-     "title": "Evropa má vlastní AI čip, který chce konkurovat Nvidii. Důležitou roli mělo sehrát i Brno",
-     "summary": "Evropa má vlastní čip pro umělou inteligenci, nizozemská Axelera chce konkurovat Nvidii nižší cenou. • Čip Titania vzešel z evropského projektu DARE, jehož součástí má být i procesor z Brna. • Brněnský Codasip ale změnil zaměření a není jasné, kdy svůj díl evropského čipového projektu dodá.",
-     "source": "Živě.cz",
-     "url": "https://www.zive.cz/clanky/evropa-ma-vlastni-ai-cip-ktery-chce-konkurovat-nvidii-dulezitou-roli-melo-sehrat-i-brno/sc-3-a-244690/default.aspx",
-     "published_at": "2026-11-27T17:45:00Z",
-     "coverage": []
-    },
-    {
-     "category": "tech",
-     "title": "Huawei se s mobily na globální trh jen tak nevrátí. A nepomůže mu ani založení nové dceřiné značky",
-     "summary": "Americký soud uznal Huawei vinným z krádeží technologií a obcházení sankcí • Firma vinu odmítá a proti rozsudku se odvolá, přesto jí při hrozí miliardové pokuty • Rozsudek komplikuje snahu značky o návrat na globální trh s telefony",
-     "source": "Živě.cz",
-     "url": "https://mobilmania.zive.cz/clanky/huawei-se-s-mobily-na-globalni-trh-jen-tak-nevrati-nepomuze-mu-ani-zalozeni-nove-dcerine-znacky/sc-3-a-1365773/default.aspx",
-     "published_at": "2026-11-28T09:45:00Z",
      "coverage": []
     }
    ]
