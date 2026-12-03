@@ -1,7 +1,45 @@
 {
  "version": 1,
- "generated_at": "2026-12-01T22:31:32Z",
+ "generated_at": "2026-12-03T03:44:08Z",
  "days": [
+  {
+   "date": "2026-12-03",
+   "items": [
+    {
+     "category": "tech",
+     "title": "Siko kupuje startup bývalých manažerů Boltu. S ním digitalizuje objednávání řemeslníků",
+     "summary": "Česká rodinná firma Siko, která prodává koupelny a kuchyně, kupuje technologickou platformu Adam. Ta propojuje zákazníky s řemeslníky a digitalizuje celý proces od poptávky a nacenění zakázky až po její dokončení. Siko uvádí, že buduje digitální ekosystém pro obor.",
+     "source": "Lupa.cz",
+     "url": "https://www.lupa.cz/aktuality/siko-kupuje-startup-byvalych-manazeru-boltu-s-nim-digitalizuje-objednavani-remeslniku/?utm_source=rss&utm_medium=text&utm_campaign=rss",
+     "published_at": "2026-12-02T14:09:32Z",
+     "coverage": [
+      "CzechCrunch",
+      "Lupa.cz"
+     ]
+    },
+    {
+     "category": "tech",
+     "title": "Prima+ nabídne HBO a Eurosport, přístup k HBO Max chystá na rok 2027",
+     "summary": "Streamovací služba Prima+ od 15. prosince rozšíří placenou nabídku o televizní kanály HBO, HBO 2 a HBO 3. V lednu 2027 přidá Eurosport 1 a Eurosport 2 i další sportovní přenosy prostřednictvím služby Eurosport 360° Full Experience.",
+     "source": "Lupa.cz",
+     "url": "https://www.lupa.cz/aktuality/prima-nabidne-hbo-a-eurosport-pristup-k-hbo-max-chysta-na-rok-2027/?utm_source=rss&utm_medium=text&utm_campaign=rss",
+     "published_at": "2026-12-02T10:52:15Z",
+     "coverage": [
+      "Lupa.cz",
+      "Živě.cz"
+     ]
+    },
+    {
+     "category": "science",
+     "title": "Tichá řeč je nový způsob komunikace s počítačem, stačí nasadit sluchátka. Technologii věří i Apple",
+     "summary": "Startup Tacit představil sluchátka, která převádějí tichou řeč na text i hlas. • Rádiové senzory v mušlích snímají rty, jazyk a čelist. • Founder Edition stojí 499 dolarů a zákazníkům v USA dorazí na podzim 2027.",
+     "source": "Živě.cz",
+     "url": "https://www.zive.cz/clanky/ticha-rec-je-novy-zpusob-komunikace-s-pocitacem-staci-nasadit-sluchatka-technologii-veri-i-apple/sc-3-a-244768/default.aspx",
+     "published_at": "2026-12-02T13:45:00Z",
+     "coverage": []
+    }
+   ]
+  },
   {
    "date": "2026-12-01",
    "items": [
@@ -62,38 +100,6 @@
      "source": "Lupa.cz",
      "url": "https://www.lupa.cz/clanky/eu-ma-kvantovy-zakon-sifrovani-mozna-v-ohrozeni-kvuli-ai-nova-simulace-molekul-z-evropy/?utm_source=rss&utm_medium=text&utm_campaign=rss",
      "published_at": "2026-11-29T18:00:00Z",
-     "coverage": []
-    }
-   ]
-  },
-  {
-   "date": "2026-11-29",
-   "items": [
-    {
-     "category": "security",
-     "title": "Důležité státní online služby nefungují, řeší se pokus o kybernetický útok",
-     "summary": "Digitální a informační agentura (DIA) řeší kybernetický incident, kvůli kterému omezuje provoz důležitých státních služeb Portál občana a Portál veřejné správy. Mělo dojít k pokusu o hackerský útok.",
-     "source": "Lupa.cz",
-     "url": "https://www.lupa.cz/aktuality/dulezite-statni-online-sluzby-nefunguji-resi-se-pokus-o-kyberneticky-utok/?utm_source=rss&utm_medium=text&utm_campaign=rss",
-     "published_at": "2026-11-29T09:39:25Z",
-     "coverage": []
-    },
-    {
-     "category": "tech",
-     "title": "Huawei se s mobily na globální trh jen tak nevrátí. A nepomůže mu ani založení nové dceřiné značky",
-     "summary": "Americký soud uznal Huawei vinným z krádeží technologií a obcházení sankcí • Firma vinu odmítá a proti rozsudku se odvolá, přesto jí při hrozí miliardové pokuty • Rozsudek komplikuje snahu značky o návrat na globální trh s telefony",
-     "source": "Živě.cz",
-     "url": "https://mobilmania.zive.cz/clanky/huawei-se-s-mobily-na-globalni-trh-jen-tak-nevrati-nepomuze-mu-ani-zalozeni-nove-dcerine-znacky/sc-3-a-1365773/default.aspx",
-     "published_at": "2026-11-28T09:45:00Z",
-     "coverage": []
-    },
-    {
-     "category": "ai",
-     "title": "FFmpeg s AI Super Resolution pro Intel oneAPI, Plasma 6.9 s dalšími vylepšeními",
-     "summary": "Týden v KDE přináší opravený KRunner či vylepšený Dolphin, týden v GNOME zejména o rozšířeních desktopu, vývojová verze Wine 11.23 pro 64bit ARM macOS, nový ovladač pro Microsoft ReFS vzniklý s pomocí reverzního inženýrství s AI Claude.",
-     "source": "Root.cz",
-     "url": "https://www.root.cz/clanky/ffmpeg-s-ai-super-resolution-pro-intel-oneapi-plasma-6-9-s-dalsimi-vylepsenimi/?utm_source=rss&utm_medium=text&utm_campaign=rss",
-     "published_at": "2026-11-28T23:00:00Z",
      "coverage": []
     }
    ]
