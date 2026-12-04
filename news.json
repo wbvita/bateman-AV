@@ -1,7 +1,43 @@
 {
  "version": 1,
- "generated_at": "2026-12-03T03:44:08Z",
+ "generated_at": "2026-12-04T05:09:03Z",
  "days": [
+  {
+   "date": "2026-12-04",
+   "items": [
+    {
+     "category": "tech",
+     "title": "Google zaplatil Heurece 400 milionů korun. Český srovnávač jako první v Evropě dotáhl spor o zneužití dominance",
+     "summary": "Google poslal Heurece 400 milionů korun jako náhradu škody za zvýhodňování vlastních nákupů. • Český srovnávač je prvním v Evropě, kdo spor s americkým gigantem dotáhl až do konce. • Šéf Heureky intenzivně zvažuje další žalobu, tentokrát kvůli období po roce 2017.",
+     "source": "Živě.cz",
+     "url": "https://www.zive.cz/clanky/google-zaplatil-heurece-400-milionu-korun-cesky-srovnavac-jako-prvni-v-evrope-dotahl-spor-o-zneuziti-dominance/sc-3-a-244788/default.aspx",
+     "published_at": "2026-12-03T13:45:00Z",
+     "coverage": [
+      "CzechCrunch",
+      "Lupa.cz",
+      "Živě.cz"
+     ]
+    },
+    {
+     "category": "security",
+     "title": "Nechrání uživatele před podvodnými reklamami, říká Evropská komise o Facebooku a Instagramu a hrozí jim pokutou",
+     "summary": "Sociální sítě Facebook a Instagram nedostatečně chrání své uživatele před riziky spojenými s podvodnými reklamami. Americká firma Meta, která obě služby provozuje, tím podle předběžného obvinění Evropské Komise (EK) může porušovat nařízení o digitálních službách (Digital Services Act, DSA).",
+     "source": "Lupa.cz",
+     "url": "https://www.lupa.cz/aktuality/nechrani-uzivatele-pred-podvodnymi-reklamami-rika-evropska-komise-o-facebooku-a-instagramu-a-hrozi-jim-pokutou/?utm_source=rss&utm_medium=text&utm_campaign=rss",
+     "published_at": "2026-12-03T11:35:41Z",
+     "coverage": []
+    },
+    {
+     "category": "crypto",
+     "title": "„Předpokládejte, že je zasaženo všechno…“ Šéf Cloudflaru varuje, že AI ohrozila šifry, které chrání weby, přihlašování i bitcoin",
+     "summary": "Americké úřady vyzvaly k rychlejšímu přechodu na postkvantovou kryptografii. • AI vyřešila problémy ovlivňující bezpečnost části dnešní kryptografie. • Šéf Cloudflaru považuje za zasažené algoritmy RSA i eliptické křivky.",
+     "source": "Živě.cz",
+     "url": "https://www.zive.cz/clanky/sef-cloudflaru-varuje-ze-ai-ohrozila-sifry/sc-3-a-244785/default.aspx",
+     "published_at": "2026-12-03T15:41:00Z",
+     "coverage": []
+    }
+   ]
+  },
   {
    "date": "2026-12-03",
    "items": [
@@ -68,38 +104,6 @@
      "source": "Živě.cz",
      "url": "https://mobilmania.zive.cz/clanky/apple-pul-roku-prehlizel-spionazni-malware-pro-iphony-ostatni-pritom-poucuje-o-bezpecnosti/sc-3-a-1365807/default.aspx",
      "published_at": "2026-12-01T16:45:00Z",
-     "coverage": []
-    }
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "items": [
-    {
-     "category": "security",
-     "title": "Portál občana či eDoklady nefungují, DIA řeší kybernetický útok [AKTUALIZACE]",
-     "summary": "AKTUALIZACE 30. 11. 8:10 – Portál občana, eDoklady a Portál veřejné správy jsou v pondělí ráno stále nedostupné.",
-     "source": "Lupa.cz",
-     "url": "https://www.lupa.cz/aktuality/dulezite-statni-online-sluzby-nefunguji-resi-se-pokus-o-kyberneticky-utok/?utm_source=rss&utm_medium=text&utm_campaign=rss",
-     "published_at": "2026-11-29T09:39:25Z",
-     "coverage": []
-    },
-    {
-     "category": "security",
-     "title": "Na Portál občana zaútočili hackeři, indicie ukazuje na Čínu. K úniku uživatelských dat nedošlo",
-     "summary": "Na Portálu občana se v neděli objevil hackerský nápis Gothic Panda. • DIA preventivně vypnula i Portál veřejné správy a aplikaci eDoklady. • Data podle prvotních informací neunikla, kdy služby obnoví, DIA zatím neoznámila.",
-     "source": "Živě.cz",
-     "url": "https://www.zive.cz/clanky/na-portal-obcana-zautocili-hackeri-indicie-ukazuje-na-cinu-dia-vypnula-i-edoklady/sc-3-a-244723/default.aspx",
-     "published_at": "2026-11-30T07:45:00Z",
-     "coverage": []
-    },
-    {
-     "category": "ai",
-     "title": "EU má kvantový zákon, šifrování možná v ohrožení kvůli AI, nová simulace molekul z Evropy",
-     "summary": "Pravidelný přehled novinek z rozsáhlého a rozvíjejícího se oboru kvantových počítačů, který vydáváme ve spolupráci s blogem Qubits.cz.",
-     "source": "Lupa.cz",
-     "url": "https://www.lupa.cz/clanky/eu-ma-kvantovy-zakon-sifrovani-mozna-v-ohrozeni-kvuli-ai-nova-simulace-molekul-z-evropy/?utm_source=rss&utm_medium=text&utm_campaign=rss",
-     "published_at": "2026-11-29T18:00:00Z",
      "coverage": []
     }
    ]
