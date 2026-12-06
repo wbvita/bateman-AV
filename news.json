@@ -1,7 +1,42 @@
 {
  "version": 1,
- "generated_at": "2026-12-05T13:15:03Z",
+ "generated_at": "2026-12-06T13:21:16Z",
  "days": [
+  {
+   "date": "2026-12-06",
+   "items": [
+    {
+     "category": "ai",
+     "title": "Našli jsme slabiny v šifrování, které chrání internet. Anthropic a OpenAI vyzývají k rychlému přechodu na postkvantovou kryptografii",
+     "summary": "Po týdnech spekulací o tom, že se americkým firmám OpenAI a Anthrropic podařilo nezávisle na sobě s pomocí velkých jazykových modelů najít problémy v současných šifrovacích algoritmech, je jasněji: společnosti vydaly společné prohlášení, ve kterém potvrzují objev slabých míst v některých krypotografických postupech, které aktuálně chrání internet.",
+     "source": "Lupa.cz",
+     "url": "https://www.lupa.cz/aktuality/nasli-jsme-slabiny-v-sifrovani-ktere-chrani-internet-anthropic-a-openai-vyzyvaji-k-rychlemu-prechodu-na-postkvantovou-kryptografii/?utm_source=rss&utm_medium=text&utm_campaign=rss",
+     "published_at": "2026-12-05T19:24:17Z",
+     "coverage": [
+      "Lupa.cz",
+      "Živě.cz"
+     ]
+    },
+    {
+     "category": "ai",
+     "title": "Umělá inteligence jako pomocník při objevování planet. V datech NASA odhalila 49 zajímavých kandidátů",
+     "summary": "Amatérští astronomové prohledali archivy teleskopů NASA pomocí AI • Nástroje OpenAI v datech vytipovaly 49 kandidátů na exoplanety • Ani jeden nález zatím není potvrzený a bude nutné další pozorování",
+     "source": "Živě.cz",
+     "url": "https://vtm.zive.cz/clanky/umela-inteligence-jako-pomocnik-pri-objevovani-planet-v-datech-nasa-odhalila-49-zajimavych-kandidatu/sc-870-a-244736/default.aspx",
+     "published_at": "2026-12-06T10:45:00Z",
+     "coverage": []
+    },
+    {
+     "category": "ai",
+     "title": "Češi vyvinuli software pro AI, který má Evropu zbavit závislosti na USA. Servery s čipy Nvidia vzniknou v Pardubicích",
+     "summary": "Evropa má nyní k dispozici software pro správu umělé inteligence. Jmenuje se Senuna AI a vytvořili jí Češi. Konkrétně vznikla ve francouzské společnosti Bull, která před časem koupila pražskou firmu DataSentics.",
+     "source": "Lupa.cz",
+     "url": "https://www.lupa.cz/aktuality/cesi-vyvinuli-software-pro-ai-ktery-ma-evropu-zbavit-zavislosti-na-usa-servery-s-cipy-nvidia-vzniknou-v-pardubicich/?utm_source=rss&utm_medium=text&utm_campaign=rss",
+     "published_at": "2026-12-06T13:08:28Z",
+     "coverage": []
+    }
+   ]
+  },
   {
    "date": "2026-12-05",
    "items": [
@@ -66,44 +101,6 @@
      "source": "Živě.cz",
      "url": "https://www.zive.cz/clanky/sef-cloudflaru-varuje-ze-ai-ohrozila-sifry/sc-3-a-244785/default.aspx",
      "published_at": "2026-12-03T15:41:00Z",
-     "coverage": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-03",
-   "items": [
-    {
-     "category": "tech",
-     "title": "Siko kupuje startup bývalých manažerů Boltu. S ním digitalizuje objednávání řemeslníků",
-     "summary": "Česká rodinná firma Siko, která prodává koupelny a kuchyně, kupuje technologickou platformu Adam. Ta propojuje zákazníky s řemeslníky a digitalizuje celý proces od poptávky a nacenění zakázky až po její dokončení. Siko uvádí, že buduje digitální ekosystém pro obor.",
-     "source": "Lupa.cz",
-     "url": "https://www.lupa.cz/aktuality/siko-kupuje-startup-byvalych-manazeru-boltu-s-nim-digitalizuje-objednavani-remeslniku/?utm_source=rss&utm_medium=text&utm_campaign=rss",
-     "published_at": "2026-12-02T14:09:32Z",
-     "coverage": [
-      "CzechCrunch",
-      "Lupa.cz"
-     ]
-    },
-    {
-     "category": "tech",
-     "title": "Prima+ nabídne HBO a Eurosport, přístup k HBO Max chystá na rok 2027",
-     "summary": "Streamovací služba Prima+ od 15. prosince rozšíří placenou nabídku o televizní kanály HBO, HBO 2 a HBO 3. V lednu 2027 přidá Eurosport 1 a Eurosport 2 i další sportovní přenosy prostřednictvím služby Eurosport 360° Full Experience.",
-     "source": "Lupa.cz",
-     "url": "https://www.lupa.cz/aktuality/prima-nabidne-hbo-a-eurosport-pristup-k-hbo-max-chysta-na-rok-2027/?utm_source=rss&utm_medium=text&utm_campaign=rss",
-     "published_at": "2026-12-02T10:52:15Z",
-     "coverage": [
-      "Lupa.cz",
-      "Živě.cz"
-     ]
-    },
-    {
-     "category": "science",
-     "title": "Tichá řeč je nový způsob komunikace s počítačem, stačí nasadit sluchátka. Technologii věří i Apple",
-     "summary": "Startup Tacit představil sluchátka, která převádějí tichou řeč na text i hlas. • Rádiové senzory v mušlích snímají rty, jazyk a čelist. • Founder Edition stojí 499 dolarů a zákazníkům v USA dorazí na podzim 2027.",
-     "source": "Živě.cz",
-     "url": "https://www.zive.cz/clanky/ticha-rec-je-novy-zpusob-komunikace-s-pocitacem-staci-nasadit-sluchatka-technologii-veri-i-apple/sc-3-a-244768/default.aspx",
-     "published_at": "2026-12-02T13:45:00Z",
      "coverage": []
     }
    ]
