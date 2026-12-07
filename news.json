@@ -1,7 +1,42 @@
 {
  "version": 1,
- "generated_at": "2026-12-06T13:21:16Z",
+ "generated_at": "2026-12-07T15:07:05Z",
  "days": [
+  {
+   "date": "2026-12-07",
+   "items": [
+    {
+     "category": "ai",
+     "title": "Největší vydavatelství v Česku propouští korektory, nahradí je umělá inteligence",
+     "summary": "Nasazování prvků takzvané umělé inteligence postupuje různými vrstvami byznysu. Velký dopad pociťují programátoři a softwarové společnosti, ale změny nastávají i médiích. Vydavatelství Mafra, které je zřejmě největším producentem tištěného obsahu v Česku a velkým hráčem na internetu, ruší lidské korektury právě a nasazuje místo nich právě AI.",
+     "source": "Lupa.cz",
+     "url": "https://www.lupa.cz/aktuality/nejvetsi-vydavatelsti-v-cesku-propousti-korektory-nahradi-je-umela-inteligence/?utm_source=rss&utm_medium=text&utm_campaign=rss",
+     "published_at": "2026-12-07T13:07:39Z",
+     "coverage": []
+    },
+    {
+     "category": "security",
+     "title": "Postřehy z bezpečnosti: Británie zakáže platit výkupné za ransomware",
+     "summary": "Podíváme se na útok na Portál občana přes neaktualizovaný systém, útoky ReLeak v Microsoft 365 Copilotu, 21 let starou chybu v Linuxu obcházející firewall a britský zákaz placení výkupného pro veřejný sektor.",
+     "source": "Root.cz",
+     "url": "https://www.root.cz/clanky/postrehy-z-bezpecnosti-britanie-zakaze-platit-vykupne-za-ransomware/?utm_source=rss&utm_medium=text&utm_campaign=rss",
+     "published_at": "2026-12-06T23:00:10Z",
+     "coverage": []
+    },
+    {
+     "category": "ai",
+     "title": "Alza otevírá centrum pro lokální AI. Aby se lépe prodávalo, přidává i poradenství",
+     "summary": "Alza otevřela v pražském showroomu v Holešovicích technologickou zónu zaměřenou na lokální umělou inteligenci, robotiku a 3D tisk. Chce v ní firmám a institucím předvádět hardware pro provoz AI modelů na vlastní infrastruktuře a věří, že se tak z firem – pozorovatelů stanou uživatelé. Dříve tento rok už zařadila do nabídky počítače pro provoz umělé inteligence za 17 a více milionů nebo humanoidy.",
+     "source": "Lupa.cz",
+     "url": "https://www.lupa.cz/aktuality/alza-otevira-centrum-pro-lokalni-ai-aby-se-lepe-prodavalo-pridava-i-poradenstvi/?utm_source=rss&utm_medium=text&utm_campaign=rss",
+     "published_at": "2026-12-07T09:38:27Z",
+     "coverage": [
+      "Lupa.cz",
+      "Živě.cz"
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-06",
    "items": [
@@ -65,42 +100,6 @@
      "source": "Živě.cz",
      "url": "https://www.zive.cz/clanky/microsoft-potvrdil-ze-chysta-windows-27h2-jeste-nevi-jestli-to-budou-dvanactky/sc-3-a-244772/default.aspx",
      "published_at": "2026-12-04T11:45:00Z",
-     "coverage": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-04",
-   "items": [
-    {
-     "category": "tech",
-     "title": "Google zaplatil Heurece 400 milionů korun. Český srovnávač jako první v Evropě dotáhl spor o zneužití dominance",
-     "summary": "Google poslal Heurece 400 milionů korun jako náhradu škody za zvýhodňování vlastních nákupů. • Český srovnávač je prvním v Evropě, kdo spor s americkým gigantem dotáhl až do konce. • Šéf Heureky intenzivně zvažuje další žalobu, tentokrát kvůli období po roce 2017.",
-     "source": "Živě.cz",
-     "url": "https://www.zive.cz/clanky/google-zaplatil-heurece-400-milionu-korun-cesky-srovnavac-jako-prvni-v-evrope-dotahl-spor-o-zneuziti-dominance/sc-3-a-244788/default.aspx",
-     "published_at": "2026-12-03T13:45:00Z",
-     "coverage": [
-      "CzechCrunch",
-      "Lupa.cz",
-      "Živě.cz"
-     ]
-    },
-    {
-     "category": "security",
-     "title": "Nechrání uživatele před podvodnými reklamami, říká Evropská komise o Facebooku a Instagramu a hrozí jim pokutou",
-     "summary": "Sociální sítě Facebook a Instagram nedostatečně chrání své uživatele před riziky spojenými s podvodnými reklamami. Americká firma Meta, která obě služby provozuje, tím podle předběžného obvinění Evropské Komise (EK) může porušovat nařízení o digitálních službách (Digital Services Act, DSA).",
-     "source": "Lupa.cz",
-     "url": "https://www.lupa.cz/aktuality/nechrani-uzivatele-pred-podvodnymi-reklamami-rika-evropska-komise-o-facebooku-a-instagramu-a-hrozi-jim-pokutou/?utm_source=rss&utm_medium=text&utm_campaign=rss",
-     "published_at": "2026-12-03T11:35:41Z",
-     "coverage": []
-    },
-    {
-     "category": "crypto",
-     "title": "„Předpokládejte, že je zasaženo všechno…“ Šéf Cloudflaru varuje, že AI ohrozila šifry, které chrání weby, přihlašování i bitcoin",
-     "summary": "Americké úřady vyzvaly k rychlejšímu přechodu na postkvantovou kryptografii. • AI vyřešila problémy ovlivňující bezpečnost části dnešní kryptografie. • Šéf Cloudflaru považuje za zasažené algoritmy RSA i eliptické křivky.",
-     "source": "Živě.cz",
-     "url": "https://www.zive.cz/clanky/sef-cloudflaru-varuje-ze-ai-ohrozila-sifry/sc-3-a-244785/default.aspx",
-     "published_at": "2026-12-03T15:41:00Z",
      "coverage": []
     }
    ]
