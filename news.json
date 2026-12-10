@@ -1,7 +1,42 @@
 {
  "version": 1,
- "generated_at": "2026-12-09T17:51:25Z",
+ "generated_at": "2026-12-10T19:34:00Z",
  "days": [
+  {
+   "date": "2026-12-10",
+   "items": [
+    {
+     "category": "ai",
+     "title": "Ondřej Vlček posílá další půlmiliardu na paliativní péči. Pomohly peníze z prodeje Aisle",
+     "summary": "Po nedávném prodeji kyberbezpečnostní společnosti Aisle věnuje její spoluzakladatel Ondřej Vlček do Nadace rodiny Vlčkových dalších 500 milionů Kč. Celkem rodina v penězích a dalším majetku do nadace vložila už téměř 2,8 miliardy. Díky tomu hodlá vedle dokončení Centra dětské podpůrné péče v pražské usedlosti Cibulka vybudovat a darovat nové lůžkové zařízení organizaci Cesta domů.",
+     "source": "Lupa.cz",
+     "url": "https://www.lupa.cz/aktuality/ondrej-vlcek-posila-dalsi-pulmiliardu-na-paliativni-peci-pomohly-penize-z-prodeje-aisle/?utm_source=rss&utm_medium=text&utm_campaign=rss",
+     "published_at": "2026-12-10T09:37:03Z",
+     "coverage": [
+      "CzechCrunch",
+      "Lupa.cz"
+     ]
+    },
+    {
+     "category": "security",
+     "title": "V Česku se šíří nebezpečný trik v prohlížeči Chrome. Stojí za ním hackeři z Číny",
+     "summary": "V České republice řádí další skupina kybernetických útočníků s vazbami na Čínu. To je dlouhodobý problém, na který upozorňují bezpečnostní složky včetně BIS. Nyní došlo k odhalení skupiny pojmenované CopperDragon působící v celé Evropě i u nás.",
+     "source": "Lupa.cz",
+     "url": "https://www.lupa.cz/aktuality/v-cesku-se-siri-nebezpecny-trik-v-prohlizeci-chrome-stoji-za-nim-hackeri-z-ciny/?utm_source=rss&utm_medium=text&utm_campaign=rss",
+     "published_at": "2026-12-10T17:51:03Z",
+     "coverage": []
+    },
+    {
+     "category": "security",
+     "title": "České státní weby znovu pod útokem. Nejedou Portál občana ani eDoklady",
+     "summary": "Necelé dva týdny po hacknutí webů státní správy se český eGovernment potýká s další vlnou kyberútoků. Dnes odpoledne neznámí pachatelé napadli Finanční správu, ta pak z preventivních důvodů omezila jejich přístupnost. Provoz se zpomalil, ale neomezil.",
+     "source": "Živě.cz",
+     "url": "https://www.zive.cz/clanky/ceske-statni-weby-znovu-pod-utokem-nejedou-portal-obcana-ani-edoklady/sc-3-a-244946/default.aspx",
+     "published_at": "2026-12-10T17:30:00Z",
+     "coverage": []
+    }
+   ]
+  },
   {
    "date": "2026-12-09",
    "items": [
@@ -63,41 +98,6 @@
      "url": "https://www.lupa.cz/aktuality/muz-ktery-do-ceska-vozil-cipy-od-nvidie-miri-do-statni-spravy-bude-zavadet-umelou-inteligenci/?utm_source=rss&utm_medium=text&utm_campaign=rss",
      "published_at": "2026-12-08T09:34:15Z",
      "coverage": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-07",
-   "items": [
-    {
-     "category": "ai",
-     "title": "Největší vydavatelství v Česku propouští korektory, nahradí je umělá inteligence",
-     "summary": "Nasazování prvků takzvané umělé inteligence postupuje různými vrstvami byznysu. Velký dopad pociťují programátoři a softwarové společnosti, ale změny nastávají i médiích. Vydavatelství Mafra, které je zřejmě největším producentem tištěného obsahu v Česku a velkým hráčem na internetu, ruší lidské korektury právě a nasazuje místo nich právě AI.",
-     "source": "Lupa.cz",
-     "url": "https://www.lupa.cz/aktuality/nejvetsi-vydavatelsti-v-cesku-propousti-korektory-nahradi-je-umela-inteligence/?utm_source=rss&utm_medium=text&utm_campaign=rss",
-     "published_at": "2026-12-07T13:07:39Z",
-     "coverage": []
-    },
-    {
-     "category": "security",
-     "title": "Postřehy z bezpečnosti: Británie zakáže platit výkupné za ransomware",
-     "summary": "Podíváme se na útok na Portál občana přes neaktualizovaný systém, útoky ReLeak v Microsoft 365 Copilotu, 21 let starou chybu v Linuxu obcházející firewall a britský zákaz placení výkupného pro veřejný sektor.",
-     "source": "Root.cz",
-     "url": "https://www.root.cz/clanky/postrehy-z-bezpecnosti-britanie-zakaze-platit-vykupne-za-ransomware/?utm_source=rss&utm_medium=text&utm_campaign=rss",
-     "published_at": "2026-12-06T23:00:10Z",
-     "coverage": []
-    },
-    {
-     "category": "ai",
-     "title": "Alza otevírá centrum pro lokální AI. Aby se lépe prodávalo, přidává i poradenství",
-     "summary": "Alza otevřela v pražském showroomu v Holešovicích technologickou zónu zaměřenou na lokální umělou inteligenci, robotiku a 3D tisk. Chce v ní firmám a institucím předvádět hardware pro provoz AI modelů na vlastní infrastruktuře a věří, že se tak z firem – pozorovatelů stanou uživatelé. Dříve tento rok už zařadila do nabídky počítače pro provoz umělé inteligence za 17 a více milionů nebo humanoidy.",
-     "source": "Lupa.cz",
-     "url": "https://www.lupa.cz/aktuality/alza-otevira-centrum-pro-lokalni-ai-aby-se-lepe-prodavalo-pridava-i-poradenstvi/?utm_source=rss&utm_medium=text&utm_campaign=rss",
-     "published_at": "2026-12-07T09:38:27Z",
-     "coverage": [
-      "Lupa.cz",
-      "Živě.cz"
-     ]
     }
    ]
   }
