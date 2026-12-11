@@ -1,7 +1,42 @@
 {
  "version": 1,
- "generated_at": "2026-12-10T19:34:00Z",
+ "generated_at": "2026-12-11T20:46:07Z",
  "days": [
+  {
+   "date": "2026-12-11",
+   "items": [
+    {
+     "category": "security",
+     "title": "Hackeři napadli startup Dronetag a získali z něj i neveřejné dokumenty k vojenským cvičením a zakázkám bezpečnostních složek",
+     "summary": "V posledních dnech čelila kybernetickému útoku mimo jiné česká technologická firma Dronetag, která nyní oznámila, že mohl mít širší dopady: útočníci se totiž dostali také k neveřejným dokumentům, mimo jiné k pozvánkám na vojenská cvičení a k dokumentaci k zakázkám bezpečnostních složek státu. Společnost uvádí, že je v kontaktu s dotčenými bezpečnostními partnery.",
+     "source": "Lupa.cz",
+     "url": "https://www.lupa.cz/aktuality/hackeri-napadli-startup-dronetag-a-ziskali-z-nej-i-neverejne-dokumenty-k-vojenskym-cvicenim-a-zakazkam-bezpecnostnich-slozek/?utm_source=rss&utm_medium=text&utm_campaign=rss",
+     "published_at": "2026-12-11T10:15:35Z",
+     "coverage": []
+    },
+    {
+     "category": "security",
+     "title": "Česká národní banka omezuje přístup ke svým systémům, reaguje na hackerský útok vedený na stát",
+     "summary": "Česká národní banka (ČNB) se připojila k preventivním opatřením zaváděným u státních informačních systémů z důvodu kybernetického útoku. Finanční regulátor zavedl takzvanou geoblokaci a omezuje přístup ze zahraničí.",
+     "source": "Lupa.cz",
+     "url": "https://www.lupa.cz/aktuality/ceska-narodni-banka-omezuje-pristup-ke-svym-systemum-reaguje-na-hackersky-utok-vedeny-na-stat/?utm_source=rss&utm_medium=text&utm_campaign=rss",
+     "published_at": "2026-12-11T16:00:23Z",
+     "coverage": []
+    },
+    {
+     "category": "tech",
+     "title": "Nový Zaklínač vypadá úžasně. Geralt už není hrdinou, uvidíte Lady Gaga a hvězdy Vikingů i Harryho Pottera",
+     "summary": "Videoherní Oscary neboli The Game Awards nejenže ocenily Grand Theft Auto VI, ale také ukázali hromadu nových trailerů. Třeba na Witchera 4.",
+     "source": "CzechCrunch",
+     "url": "https://cc.cz/novy-zaklinac-vypada-uzasne-geralt-uz-neni-hrdinou-uvidite-lady-gaga-a-hvezdy-vikingu-i-harryho-pottera/",
+     "published_at": "2026-12-11T05:53:00Z",
+     "coverage": [
+      "CzechCrunch",
+      "Živě.cz"
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-10",
    "items": [
@@ -65,38 +100,6 @@
      "source": "CzechCrunch",
      "url": "https://cc.cz/driv-se-chodilo-do-kostela-ted-do-kauflandu-rika-zakladatel-fidurocku-za-pul-miliardy-jde-do-rakouska/",
      "published_at": "2026-12-09T11:48:29Z",
-     "coverage": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "items": [
-    {
-     "category": "ai",
-     "title": "Největší vydavatelství v Česku propouští korektory, nahradí je umělá inteligence",
-     "summary": "Nasazování prvků takzvané umělé inteligence postupuje různými vrstvami byznysu. Velký dopad pociťují programátoři a softwarové společnosti, ale změny nastávají i médiích. Vydavatelství Mafra, které je zřejmě největším producentem tištěného obsahu v Česku a velkým hráčem na internetu, ruší lidské korektury a nasazuje místo nich právě AI.",
-     "source": "Lupa.cz",
-     "url": "https://www.lupa.cz/aktuality/nejvetsi-vydavatelsti-v-cesku-propousti-korektory-nahradi-je-umela-inteligence/?utm_source=rss&utm_medium=text&utm_campaign=rss",
-     "published_at": "2026-12-07T13:07:39Z",
-     "coverage": []
-    },
-    {
-     "category": "science",
-     "title": "Krach megafúze století. Tesla a SpaceX ukončily jednání o spojení a rozhodně to není tak, že by se Musk nedomluvil s Muskem",
-     "summary": "Tesla a SpaceX ukončily jednání o fúzi, výbory se neshodly na ceně ani podmínkách. • Akcie Tesly po oznámení zavřely o 10 % níž, trh čekal dohodu do Vánoc. • Firmy dál spolupracují, Tesla ale musí autonomii a Optimus platit sama.",
-     "source": "Živě.cz",
-     "url": "https://www.zive.cz/clanky/krach-megafuze-stoleti-tesla-a-spacex-ukoncily-jednani-o-spojeni-a-rozhodne-to-neni-tak-ze-by-se-musk-nedomluvil-s-muskem/sc-3-a-244878/default.aspx",
-     "published_at": "2026-12-08T13:45:00Z",
-     "coverage": []
-    },
-    {
-     "category": "tech",
-     "title": "Muž, který do Česka vozil čipy od Nvidie, míří do státní správy. Bude zavádět umělou inteligenci",
-     "summary": "Česko bude mít svého šéfa pro zavádění a koordinaci umělé inteligence ve státní správě. Pozici Chief AI Officer (CAIO) bude zastávat Petr Plodík, který je známý díky byznysu s Nvidií. Plodík uspěl ve výběrovém řízení, jehož součástí bylo přes 80 uchazečů.",
-     "source": "Lupa.cz",
-     "url": "https://www.lupa.cz/aktuality/muz-ktery-do-ceska-vozil-cipy-od-nvidie-miri-do-statni-spravy-bude-zavadet-umelou-inteligenci/?utm_source=rss&utm_medium=text&utm_campaign=rss",
-     "published_at": "2026-12-08T09:34:15Z",
      "coverage": []
     }
    ]
